@@ -105,6 +105,37 @@ function nuke {
 
 
 # -----------------------------------------------------------------------------
+# admin
+#
+# Reopens Windows Terminal as administrator and closes the current session.
+#
+# Options:
+# -h, --here    Opens the elevated terminal in the current directory.
+#
+# Usage:
+# admin
+# admin -h
+# admin --here
+# -----------------------------------------------------------------------------
+
+function admin {
+    param(
+        [Alias("h")]
+        [switch]$Here
+    )
+
+    if ($Here) {
+        Start-Process wt.exe -Verb RunAs -ArgumentList "-d", "`"$PWD`""
+    }
+    else {
+        Start-Process wt.exe -Verb RunAs
+    }
+
+    exit
+}
+
+
+# -----------------------------------------------------------------------------
 # Winfetch
 # Displays system information when PowerShell starts.
 #
