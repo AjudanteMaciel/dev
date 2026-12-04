@@ -71,6 +71,7 @@ Use `bash workspace/linux/sync.sh status|pull|push`. O script detecta Arch, NixO
 1. Instale o Codex e o Claude Code conforme as instruções oficiais atuais. Confirme com `codex --version` e `claude --version`.
 2. A pasta `work/` é ignorada por este repositório público. Pergunte se tenho um repositório privado de trabalho. Se tiver, inicialize-o dentro de `work/` com `git init`, `git remote add origin <URL que eu informar>` e `git pull origin main`. Use `init` + `pull`, e não `clone`, porque a pasta já existe e não está vazia. Nunca registre a URL, o nome da empresa ou detalhes do trabalho neste repositório.
 3. Exponha as skills aos agentes com junctions (Windows: `New-Item -ItemType Junction`; Linux: `ln -s`). Para cada subpasta de `work/skills/` e, se existir, de `ia/skills/`, crie um link com o mesmo nome em `~/.agents/skills/`, que o Codex lê, e em `~/.claude/skills/`, que o Claude Code lê. Não copie as pastas: os links mantêm uma única fonte versionada.
+   No Windows, os passos 2 e 3 são feitos por `pwsh -NoProfile -File .\workspace\windows\setup-work.ps1 -Url <URL>`. O script para sem sobrescrever nada se algum arquivo versionado já existir em `work/`. Com `-SkillsOnly`, ele só recria as junctions.
 4. Checklist manual, que depende de mim:
    - fazer login no Codex, no Claude Code e nas contas Git usadas;
    - configurar a VPN com os arquivos de `work/config/`, que não são versionados;
