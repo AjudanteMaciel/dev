@@ -1,12 +1,11 @@
 {
 
-    "workbench.iconTheme": "icons",
-    "workbench.colorTheme": "Tokyo Night",
+    "workbench.iconTheme": "material-icon-theme",
     "window.menuBarVisibility": "toggle",
 
     // fonts -------------------------------------------------------  ==>
 
-    "editor.fontFamily": "Fira Code",
+    "editor.fontFamily": "FiraCode Nerd Font Mono, monospace",
     "editor.fontLigatures": "'calt', 'cv01', 'cv06', 'ss01', 'ss02', 'ss03', 'ss04', 'ss05', 'ss06', 'zero'",
     
     "terminal.integrated.fontFamily": "FiraCode Nerd Font Mono",
@@ -54,9 +53,25 @@
     "BracketHighlighter.blurOutOfScopeText": true,
     "BracketHighlighter.customSymbols": [],
     "BracketHighlighter.differentSymbolHighlightingUsed": true,
-    "python.defaultInterpreterPath": "d:\\dev\\python\\arte_do_reino\\Scripts\\python.exe",
     "javascript.updateImportsOnFileMove.enabled": "always",
     "powershell.promptToUpdatePowerShell": false,
-    "files.autoSave": "afterDelay"
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "git.blame.statusBarItem.enabled": true,
+    "scm.graph.pageSize": 10,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "typescript": true
+    },
+    "security.workspace.trust.emptyWindow": false,
+    "security.workspace.trust.enabled": false,
+    "editor.tabSize": 2,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.rvdata2": "default"
+    },
+    "git.confirmSync": false
 
 }

@@ -289,7 +289,7 @@ function info_blank_all {
 @(
     "title"
     "custom_dashes"
-    "custom_weather"
+    #"custom_weather"
     "os"
     "computer"
     "kernel"

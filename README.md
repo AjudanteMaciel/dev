@@ -39,7 +39,10 @@ Dentro deste repositório, você também encontrará arquivos personalizados com
 ### 📋 Exemplos de Arquivos:
 
 - **desktop.ini**: Arquivo que personaliza os ícones das pastas para um visual mais organizado.
+- **icon_setup.bat**: Execute após clonar ou mover o repositório para aplicar os ícones das pastas. O script encontra os arquivos a partir da própria pasta do repositório.
 - **scripts/**: Contém scripts que configuram o ambiente de desenvolvimento, como instalações de dependências e setups para cada projeto.
+
+As configurações em `workspace/` estão organizadas em `windows/`, `linux/` e recursos compartilhados. Após formatar um sistema **ou para atualizar outra máquina desatualizada**, peça ao agente para ler [workspace/AGENTS.md](workspace/AGENTS.md) e configurar o ambiente completo; ele contém os fluxos de restauração, atualização e sincronização.
 
 ## 🚀 Contribuindo
 

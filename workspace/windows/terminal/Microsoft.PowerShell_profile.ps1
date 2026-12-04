@@ -8,7 +8,10 @@
 # Initializes Oh My Posh using the custom Kushal theme.
 # -----------------------------------------------------------------------------
 
-oh-my-posh init pwsh --config "C:\Users\mdfaria\Documents\dev\workspace\windos_terminal\oh-my-posh themes\kushal.omp.json" | Invoke-Expression
+$poshTheme = Join-Path $HOME '.config\oh-my-posh\kushal.omp.json'
+if ((Get-Command oh-my-posh -ErrorAction SilentlyContinue) -and (Test-Path $poshTheme)) {
+    oh-my-posh init pwsh --config $poshTheme | Invoke-Expression
+}
 
 
 # -----------------------------------------------------------------------------
