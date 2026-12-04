@@ -66,6 +66,16 @@ Ao receber o mesmo pedido após instalar Linux, identifique a distribuição e c
 
 Use `bash workspace/linux/sync.sh status|pull|push`. O script detecta Arch, NixOS, SteamOS e Ubuntu via `/etc/os-release`, sincroniza o VS Code compartilhado e aplica `.bashrc`/`.profile` apenas em Ubuntu/WSL. As pastas `arch/`, `nixos/` e `steamos/` ainda são pontos de partida, **não setups completos**. Quando uma dessas distribuições estiver instalada, levante as configurações reais, crie arquivos próprios na pasta correspondente e amplie o script de sincronização. Para importar automaticamente a cada hora, execute `bash workspace/linux/sync.sh --install-timer` em uma sessão com systemd de usuário, após validar o fluxo. Para remover o timer, use `systemctl --user disable --now dev-workspace-sync.timer`.
 
+## Agentes de IA
+
+1. Instale o Codex e o Claude Code conforme as instruções oficiais atuais. Confirme com `codex --version` e `claude --version`.
+2. A pasta `work/` é ignorada por este repositório público. Pergunte se tenho um repositório privado de trabalho. Se tiver, inicialize-o dentro de `work/` com `git init`, `git remote add origin <URL que eu informar>` e `git pull origin main`. Use `init` + `pull`, e não `clone`, porque a pasta já existe e não está vazia. Nunca registre a URL, o nome da empresa ou detalhes do trabalho neste repositório.
+3. Exponha as skills aos agentes com junctions (Windows: `New-Item -ItemType Junction`; Linux: `ln -s`). Para cada subpasta de `work/skills/` e, se existir, de `ia/skills/`, crie um link com o mesmo nome em `~/.agents/skills/`, que o Codex lê, e em `~/.claude/skills/`, que o Claude Code lê. Não copie as pastas: os links mantêm uma única fonte versionada.
+4. Checklist manual, que depende de mim:
+   - fazer login no Codex, no Claude Code e nas contas Git usadas;
+   - configurar a VPN com os arquivos de `work/config/`, que não são versionados;
+   - clonar os repositórios de trabalho em `work/repos/`.
+
 ## Manutenção
 
 Ao adicionar uma configuração, coloque-a na pasta do sistema ou distribuição adequada, acrescente um mapeamento ao sincronizador e descreva o destino aqui. Evite caminhos absolutos e arquivos com credenciais. `workspace_setup.txt` foi removido; este arquivo descreve o fluxo atual.
