@@ -1,6 +1,6 @@
 {
 
-    "workbench.iconTheme": "material-icon-theme",
+    "workbench.iconTheme": "icons",
     "window.menuBarVisibility": "toggle",
 
     // fonts -------------------------------------------------------  ==>
@@ -72,6 +72,10 @@
         "*.copilotmd": "vscode.markdown.preview.editor",
         "*.rvdata2": "default"
     },
-    "git.confirmSync": false
+    "git.confirmSync": false,
+    "markdown-table-formatter.markdownGrammarScopes": [
+        "markdown",
+        "skill"
+    ]
 
 }
