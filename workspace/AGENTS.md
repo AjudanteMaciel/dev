@@ -24,6 +24,7 @@ Este repositório guarda apenas configurações pessoais sem senhas ou tokens. A
 - `vscode/`, `icons/`, `fonts/`, `tools/` e `docs/`: recursos compartilhados. `docs/git_conventional_commits.txt` é uma referência de escrita, não uma configuração instalada.
 - `windows/terminal/`: Windows Terminal, perfil PowerShell e tema Oh My Posh.
 - `windows/winfetch/`: Winfetch e sua configuração.
+- `windows/powertoys/`: configurações do PowerToys, espelhando `%LOCALAPPDATA%\Microsoft\PowerToys` (geral, cada módulo, layouts do FancyZones e plugins do PowerToys Run).
 - `linux/ubuntu-wsl/`: arquivos Bash herdados do antigo `wls/`. Eles parecem vir de Ubuntu/WSL; confirme a distribuição antes de aplicá-los.
 - `linux/arch/`, `linux/nixos/` e `linux/steamos/`: espaços reservados para configurações próprias dessas distribuições. Não reutilize arquivos de Ubuntu sem conferir compatibilidade. SteamOS ainda não tem configuração capturada.
 
@@ -38,6 +39,7 @@ Este repositório guarda apenas configurações pessoais sem senhas ou tokens. A
 | Versões do Python | pyenv-win em `dev/python/pyenv`; `PYENV_ROOT`, `PYENV_HOME` e `PYENV` apontam para essa instalação | `pyenv versions`, `python --version` |
 | Ambientes e pacotes Python | `uv` em `~/.local/bin/uv.exe` | `uv --version` |
 | Pacotes de sistema | Chocolatey e WinGet | `choco list --limit-output`, `winget list` |
+| Utilitários do Windows (FancyZones, PowerToys Run etc.) | PowerToys instalado por usuário via WinGet em `%LOCALAPPDATA%\PowerToys` | `winget list --id Microsoft.PowerToys -e` |
 | Build Android/Java | Android SDK em `%LOCALAPPDATA%\Android\Sdk`; Gradle instalado pelo Chocolatey | `adb version`, `gradle --version` |
 
 JVMS, NVM e pyenv-win são gerenciadores de versões; `uv` gerencia ambientes e dependências Python. Chocolatey e WinGet instalam ferramentas no sistema. A lista descreve o estado observado neste PC, não versões obrigatórias para todos os projetos.
@@ -49,7 +51,9 @@ JVMS, NVM e pyenv-win são gerenciadores de versões; `uv` gerencia ambientes e 
 3. Configure NVM for Windows com `NVM_HOME` apontando para `node/nvm` e `NVM_SYMLINK` para `node/nodejs` no clone atual. Ajuste `root` e `path` em `node/nvm/settings.txt`, que hoje contêm caminhos absolutos desta máquina. Coloque NVM e o symlink no `PATH`. Use `nvm list` e `nvm use <versão>`; confirme com `node --version`.
 4. Instale pyenv-win em `python/pyenv` dentro do clone atual, seguindo o mesmo padrão de JVMS e NVM. Configure `PYENV`, `PYENV_HOME` e `PYENV_ROOT` para essa pasta e inclua `python/pyenv/bin` e `python/pyenv/shims` no `PATH`. Depois use `pyenv versions` e `pyenv global <versão>`. A instalação local e as versões de Python são ignoradas pelo Git, então devem ser instaladas novamente em outro PC. Instale `uv` separadamente se quiser o mesmo fluxo Python deste PC; confirme ambos com os comandos da tabela.
 5. Instale o Android SDK e defina `ANDROID_HOME` e `ANDROID_SDK_ROOT` para o diretório real do SDK. Gradle foi encontrado pelo Chocolatey; confira a versão exigida por cada projeto antes de instalar ou atualizar.
-6. Sincronize as configurações pessoais pelos comandos abaixo. A sincronização não instala os programas nem configura `PATH` ou variáveis de ambiente.
+6. Instale o PowerToys com `winget install --id Microsoft.PowerToys -e --source winget --scope user` e abra-o uma vez para criar a pasta de configuração. Feche-o pela bandeja antes do `Push`, pois ele regrava as configurações ao sair; o script avisa se ele ainda estiver aberto. O `Push` aplica os módulos ativados (`settings.json` da raiz), as configurações de cada módulo, o mapeamento do Keyboard Manager, os plugins do PowerToys Run e os layouts do FancyZones. Depois dele, abra o PowerToys, confira os módulos e, no editor do FancyZones (`Win+Shift+'`), aplique `Layout personalizado 1` no monitor ultrawide (o layout foi desenhado para uma área de 3440x1392).
+   O sincronizador grava `%LOCALAPPDATA%` no lugar do caminho do usuário e o expande no `Push`. Ficam de fora, por serem estado da máquina ou histórico: logs, `Updates/`, `UpdateState.json`, `last_version_run.json`, `oobe_settings.json`, `settings-placement.json`, `settings-telemetry.json`, o histórico do Color Picker, as listas recentes do PowerRename, o histórico, o cache e as seleções do PowerToys Run e, no FancyZones, `applied-layouts.json` (traz identificadores e números de série dos monitores), `app-zone-history.json`, `editor-parameters.json` e `last-used-virtual-desktop.json`. Para versionar outro arquivo do PowerToys, inclua-o em `$powerToysInclude` no `sync.ps1`.
+7. Sincronize as configurações pessoais pelos comandos abaixo. A sincronização não instala os programas nem configura `PATH` ou variáveis de ambiente.
 
 ### Configurações versionadas
 

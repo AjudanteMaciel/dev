@@ -19,6 +19,40 @@ $files = @(
     @('windows\winfetch\config.ps1', (Join-Path $HOME '.config\winfetch\config.ps1')),
     @('windows\winfetch\winfetch.ps1', (Join-Path $HOME 'Documents\PowerShell\Scripts\winfetch.ps1'))
 )
+# PowerToys: só configurações portáteis. Logs, atualizações, históricos, caches e o
+# layout aplicado por monitor (FancyZones\applied-layouts.json) ficam de fora.
+$powerToys = Join-Path $env:LOCALAPPDATA 'Microsoft\PowerToys'
+$powerToysRepo = Join-Path $root 'windows\powertoys'
+$powerToysInclude = '^([^\\]+\\)?settings\.json$|' +
+    '^Keyboard Manager\\default\.json$|' +
+    '^File Locksmith\\file-locksmith-settings\.json$|' +
+    '^Image Resizer\\image-resizer-settings\.json$|' +
+    '^PowerRename\\power-rename-settings\.json$|' +
+    '^PowerToys Run\\Settings\\PowerToysRunSettings\.json$|' +
+    '^PowerToys Run\\Settings\\Plugins\\[^\\]+\\[^\\]+\.json$|' +
+    '^FancyZones\\(custom-layouts|layout-hotkeys|layout-templates|default-layouts)\.json$'
+$powerToysNames = foreach ($base in $powerToys, $powerToysRepo) {
+    if (Test-Path -LiteralPath $base) {
+        Get-ChildItem -LiteralPath $base -Recurse -File |
+            ForEach-Object { $_.FullName.Substring($base.Length + 1) } |
+            Where-Object { $_ -match $powerToysInclude }
+    }
+}
+foreach ($name in $powerToysNames | Sort-Object -Unique) {
+    $files += , @("windows\powertoys\$name", (Join-Path $powerToys $name), 'powertoys')
+}
+
+# Caminhos do PowerToys ficam como %LOCALAPPDATA% no repositório e são expandidos no Push.
+function ConvertTo-RepoText([string]$Text) {
+    [regex]::Replace($Text, '[A-Za-z]:\\\\Users\\\\[^\\"]+\\\\AppData\\\\Local(?=\\\\|")', '%LOCALAPPDATA%')
+}
+function ConvertTo-LocalText([string]$Text) {
+    $Text.Replace('%LOCALAPPDATA%', $env:LOCALAPPDATA.Replace('\', '\\'))
+}
+
+if ($Mode -eq 'Push' -and (Get-Process -Name 'PowerToys' -ErrorAction SilentlyContinue)) {
+    Write-Warning 'PowerToys está aberto e pode sobrescrever a configuração aplicada. Feche-o pela bandeja e execute Push de novo.'
+}
 
 if ($InstallTask) {
     $launcher = Join-Path $PSScriptRoot 'windows\sync_hidden.vbs'
@@ -36,6 +70,19 @@ foreach ($entry in $files) {
     $destination = if ($Mode -eq 'Push') { $local } else { $repo }
     if (-not (Test-Path -LiteralPath $source)) {
         if ($Mode -ne 'Status') { Write-Warning "Ausente: $source" }
+        continue
+    }
+    if ($entry.Count -gt 2) {
+        $text = [System.IO.File]::ReadAllText($source)
+        $text = if ($Mode -eq 'Push') { ConvertTo-LocalText $text } else { ConvertTo-RepoText $text }
+        if ((Test-Path -LiteralPath $destination) -and [System.IO.File]::ReadAllText($destination) -ceq $text) { continue }
+        if ($Mode -eq 'Status') {
+            Write-Host "Diferente: $($entry[0])"
+            continue
+        }
+        New-Item -ItemType Directory -Path (Split-Path -Parent $destination) -Force | Out-Null
+        [System.IO.File]::WriteAllText($destination, $text)
+        Write-Host "$Mode`: $($entry[0])"
         continue
     }
     if ($Mode -eq 'Pull' -and $entry[0] -in @('vscode\settings.json', 'windows\terminal\settings.json', 'windows\terminal\Microsoft.PowerShell_profile.ps1')) {

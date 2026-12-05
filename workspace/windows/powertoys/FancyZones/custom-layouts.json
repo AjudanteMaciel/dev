@@ -1,0 +1,40 @@
+{
+  "custom-layouts": [
+    {
+      "uuid": "{B4F604DB-8FF0-44B2-9276-863CBF896448}",
+      "name": "Layout personalizado 1",
+      "type": "canvas",
+      "info": {
+        "ref-width": 3440,
+        "ref-height": 1392,
+        "zones": [
+          {
+            "X": 460,
+            "Y": 35,
+            "width": 2520,
+            "height": 1322
+          },
+          {
+            "X": 980,
+            "Y": 160,
+            "width": 1480,
+            "height": 1072
+          },
+          {
+            "X": 2980,
+            "Y": 35,
+            "width": 460,
+            "height": 1322
+          },
+          {
+            "X": 0,
+            "Y": 35,
+            "width": 460,
+            "height": 1322
+          }
+        ],
+        "sensitivity-radius": 20
+      }
+    }
+  ]
+}
