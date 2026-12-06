@@ -1,0 +1,356 @@
+{
+  "install-pyenv-win.ps1": {
+    "mtime": 1776052985.8364427,
+    "seen": 1796592191.8843436,
+    "ast_hash": "e0e496e404b9216ac1736bddd89c70f7",
+    "semantic_hash": "e0e496e404b9216ac1736bddd89c70f7"
+  },
+  "tools/NotAFK/NotAFK.csproj": {
+    "mtime": 1789566234.9004414,
+    "seen": 1796592191.8843482,
+    "ast_hash": "82dddb9c32ae083e95757379da7c64b5",
+    "semantic_hash": "82dddb9c32ae083e95757379da7c64b5"
+  },
+  "tools/NotAFK/Program.cs": {
+    "mtime": 1789554854.7224476,
+    "seen": 1796592191.8843503,
+    "ast_hash": "427f8e198b2b7469c85be5459e2d1319",
+    "semantic_hash": "427f8e198b2b7469c85be5459e2d1319"
+  },
+  "workspace/linux/sync.sh": {
+    "mtime": 1796399310.2208724,
+    "seen": 1796592191.8843513,
+    "ast_hash": "fa950fd4c0977e08f102c5e0bf8e0568",
+    "semantic_hash": "fa950fd4c0977e08f102c5e0bf8e0568"
+  },
+  "workspace/sync.ps1": {
+    "mtime": 1796429402.4749868,
+    "seen": 1796592191.884352,
+    "ast_hash": "820f1eedcabb05d64c206f38ea8628f2",
+    "semantic_hash": "820f1eedcabb05d64c206f38ea8628f2"
+  },
+  "workspace/vscode/settings.json": {
+    "mtime": 1796420984.1978962,
+    "seen": 1796592191.8843527,
+    "ast_hash": "0ffd2ac64aca658cbe6c7056ca844469",
+    "semantic_hash": "0ffd2ac64aca658cbe6c7056ca844469"
+  },
+  "workspace/windows/powertoys/AdvancedPaste/settings.json": {
+    "mtime": 1796429408.6469808,
+    "seen": 1796592191.8843536,
+    "ast_hash": "cc764af9c823c6aaf0d6f89fb1136e91",
+    "semantic_hash": "cc764af9c823c6aaf0d6f89fb1136e91"
+  },
+  "workspace/windows/powertoys/AltWindowCycle/settings.json": {
+    "mtime": 1796579383.6041913,
+    "seen": 1796592191.884354,
+    "ast_hash": "8bc93a30ed4a5ea3437092e9fff5bf2c",
+    "semantic_hash": "8bc93a30ed4a5ea3437092e9fff5bf2c"
+  },
+  "workspace/windows/powertoys/AlwaysOnTop/settings.json": {
+    "mtime": 1796429408.6505027,
+    "seen": 1796592191.8843548,
+    "ast_hash": "20ae62f3cc981281beec8085f2404af6",
+    "semantic_hash": "20ae62f3cc981281beec8085f2404af6"
+  },
+  "workspace/windows/powertoys/Awake/settings.json": {
+    "mtime": 1796429408.6530178,
+    "seen": 1796592191.884355,
+    "ast_hash": "da48654c3fb0f51e90a297d5ed3023b1",
+    "semantic_hash": "da48654c3fb0f51e90a297d5ed3023b1"
+  },
+  "workspace/windows/powertoys/ColorPicker/settings.json": {
+    "mtime": 1796446184.4600954,
+    "seen": 1796592191.8843558,
+    "ast_hash": "8fca8be79e9a7bffac729d4d2a141400",
+    "semantic_hash": "8fca8be79e9a7bffac729d4d2a141400"
+  },
+  "workspace/windows/powertoys/CropAndLock/settings.json": {
+    "mtime": 1796429408.657545,
+    "seen": 1796592191.8843565,
+    "ast_hash": "61aeaa2a5435c6dc98d0cadad70047ef",
+    "semantic_hash": "61aeaa2a5435c6dc98d0cadad70047ef"
+  },
+  "workspace/windows/powertoys/EnvironmentVariables/settings.json": {
+    "mtime": 1796429408.6595557,
+    "seen": 1796592191.8843572,
+    "ast_hash": "18ec23f642e164c1dd09b0197446ee8f",
+    "semantic_hash": "18ec23f642e164c1dd09b0197446ee8f"
+  },
+  "workspace/windows/powertoys/FancyZones/custom-layouts.json": {
+    "mtime": 1796435385.1376827,
+    "seen": 1796592191.8843577,
+    "ast_hash": "bb5e9106e041c7c23ed3eb91709e1a00",
+    "semantic_hash": "bb5e9106e041c7c23ed3eb91709e1a00"
+  },
+  "workspace/windows/powertoys/FancyZones/default-layouts.json": {
+    "mtime": 1796429408.6625926,
+    "seen": 1796592191.8843584,
+    "ast_hash": "8e06babcbfb99e072f27de81c2fe1f10",
+    "semantic_hash": "8e06babcbfb99e072f27de81c2fe1f10"
+  },
+  "workspace/windows/powertoys/FancyZones/layout-hotkeys.json": {
+    "mtime": 1796429408.6659758,
+    "seen": 1796592191.884359,
+    "ast_hash": "6209a350dfbd075910476b9379cacbe1",
+    "semantic_hash": "6209a350dfbd075910476b9379cacbe1"
+  },
+  "workspace/windows/powertoys/FancyZones/layout-templates.json": {
+    "mtime": 1796429408.6681836,
+    "seen": 1796592191.8843594,
+    "ast_hash": "5ab60ef5af993b806702988ca15a735e",
+    "semantic_hash": "5ab60ef5af993b806702988ca15a735e"
+  },
+  "workspace/windows/powertoys/FancyZones/settings.json": {
+    "mtime": 1796435385.1882226,
+    "seen": 1796592191.8843598,
+    "ast_hash": "f8855f01f32011397526fecbdce7574e",
+    "semantic_hash": "f8855f01f32011397526fecbdce7574e"
+  },
+  "workspace/windows/powertoys/File Locksmith/file-locksmith-settings.json": {
+    "mtime": 1796429408.672215,
+    "seen": 1796592191.8843608,
+    "ast_hash": "0cc5e008f0c70d49ccdca0f805d2ad8b",
+    "semantic_hash": "0cc5e008f0c70d49ccdca0f805d2ad8b"
+  },
+  "workspace/windows/powertoys/FindMyMouse/settings.json": {
+    "mtime": 1796429408.6742353,
+    "seen": 1796592191.8843613,
+    "ast_hash": "a199ad11bf38bbc54f9e6e1d7cf11cac",
+    "semantic_hash": "a199ad11bf38bbc54f9e6e1d7cf11cac"
+  },
+  "workspace/windows/powertoys/Image Resizer/image-resizer-settings.json": {
+    "mtime": 1796429408.675747,
+    "seen": 1796592191.8843617,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": "99914b932bd37a50b983c5e7c90ae93b"
+  },
+  "workspace/windows/powertoys/Keyboard Manager/default.json": {
+    "mtime": 1796429408.678393,
+    "seen": 1796592191.8843622,
+    "ast_hash": "300fff25de4ed765307fba7cfe1ee184",
+    "semantic_hash": "300fff25de4ed765307fba7cfe1ee184"
+  },
+  "workspace/windows/powertoys/Keyboard Manager/settings.json": {
+    "mtime": 1796429408.6799016,
+    "seen": 1796592191.884363,
+    "ast_hash": "e88c048048e67a09928dc773572e7e0b",
+    "semantic_hash": "e88c048048e67a09928dc773572e7e0b"
+  },
+  "workspace/windows/powertoys/LightSwitch/settings.json": {
+    "mtime": 1796446184.4897974,
+    "seen": 1796592191.8843634,
+    "ast_hash": "926e1251816ccb4c1b4ab2ffe715d77a",
+    "semantic_hash": "926e1251816ccb4c1b4ab2ffe715d77a"
+  },
+  "workspace/windows/powertoys/Measure Tool/settings.json": {
+    "mtime": 1796429408.6827848,
+    "seen": 1796592191.8843641,
+    "ast_hash": "d564a223362cd6d617d422cea321c43f",
+    "semantic_hash": "d564a223362cd6d617d422cea321c43f"
+  },
+  "workspace/windows/powertoys/MouseHighlighter/settings.json": {
+    "mtime": 1796429408.6848013,
+    "seen": 1796592191.8843646,
+    "ast_hash": "f61b42ec21da5304d57d05b10f92670a",
+    "semantic_hash": "f61b42ec21da5304d57d05b10f92670a"
+  },
+  "workspace/windows/powertoys/MouseJump/settings.json": {
+    "mtime": 1796429408.686308,
+    "seen": 1796592191.8843653,
+    "ast_hash": "17878bdccdc348e54fff9aa43261e5ce",
+    "semantic_hash": "17878bdccdc348e54fff9aa43261e5ce"
+  },
+  "workspace/windows/powertoys/MousePointerCrosshairs/settings.json": {
+    "mtime": 1796429408.688972,
+    "seen": 1796592191.8843658,
+    "ast_hash": "d72de61acd03c214aefeb34546df340c",
+    "semantic_hash": "d72de61acd03c214aefeb34546df340c"
+  },
+  "workspace/windows/powertoys/MouseWithoutBorders/settings.json": {
+    "mtime": 1796446184.5028446,
+    "seen": 1796592191.8843663,
+    "ast_hash": "5e7aceee42656b793030645dc5f3931a",
+    "semantic_hash": "5e7aceee42656b793030645dc5f3931a"
+  },
+  "workspace/windows/powertoys/NewPlus/settings.json": {
+    "mtime": 1796429408.6909842,
+    "seen": 1796592191.8843668,
+    "ast_hash": "ee55ad93ef08cbe76de93a2de767ecee",
+    "semantic_hash": "ee55ad93ef08cbe76de93a2de767ecee"
+  },
+  "workspace/windows/powertoys/Peek/settings.json": {
+    "mtime": 1796579383.635776,
+    "seen": 1796592191.8843677,
+    "ast_hash": "3e466e61d5d72f53d78d20bd75004416",
+    "semantic_hash": "3e466e61d5d72f53d78d20bd75004416"
+  },
+  "workspace/windows/powertoys/PowerDisplay/settings.json": {
+    "mtime": 1796446184.5103521,
+    "seen": 1796592191.8843682,
+    "ast_hash": "430da71d9fa6087cb065af89fe8190a9",
+    "semantic_hash": "430da71d9fa6087cb065af89fe8190a9"
+  },
+  "workspace/windows/powertoys/PowerRename/power-rename-settings.json": {
+    "mtime": 1796429408.6942608,
+    "seen": 1796592191.8843687,
+    "ast_hash": "f501b5c590f9fc35750e0675181b397b",
+    "semantic_hash": "f501b5c590f9fc35750e0675181b397b"
+  },
+  "workspace/windows/powertoys/PowerToys Run/Settings/Plugins/Microsoft.Plugin.Folder/FolderSettings.json": {
+    "mtime": 1796429408.6997967,
+    "seen": 1796592191.8843691,
+    "ast_hash": "a739038d036bf1bea08e45bf48f5a1c5",
+    "semantic_hash": "a739038d036bf1bea08e45bf48f5a1c5"
+  },
+  "workspace/windows/powertoys/PowerToys Run/Settings/Plugins/Microsoft.Plugin.Indexer/IndexerSettings.json": {
+    "mtime": 1796429408.7018123,
+    "seen": 1796592191.8843696,
+    "ast_hash": "3f25b43eeaec7ec066dd56eea91b7308",
+    "semantic_hash": "3f25b43eeaec7ec066dd56eea91b7308"
+  },
+  "workspace/windows/powertoys/PowerToys Run/Settings/Plugins/Microsoft.Plugin.Program/ProgramPluginSettings.json": {
+    "mtime": 1796579383.644019,
+    "seen": 1796592191.88437,
+    "ast_hash": "7d538889b1e2324aa40d66b97e744c2f",
+    "semantic_hash": "7d538889b1e2324aa40d66b97e744c2f"
+  },
+  "workspace/windows/powertoys/PowerToys Run/Settings/Plugins/Microsoft.Plugin.Shell/ShellPluginSettings.json": {
+    "mtime": 1796429408.7065299,
+    "seen": 1796592191.8843708,
+    "ast_hash": "8b4f4fd8900094055fa6bda8b172e21b",
+    "semantic_hash": "8b4f4fd8900094055fa6bda8b172e21b"
+  },
+  "workspace/windows/powertoys/PowerToys Run/Settings/Plugins/Microsoft.Plugin.Uri/UriSettings.json": {
+    "mtime": 1796429408.7080393,
+    "seen": 1796592191.8843715,
+    "ast_hash": "0bc7609b3d85985d4fe308d1143b233b",
+    "semantic_hash": "0bc7609b3d85985d4fe308d1143b233b"
+  },
+  "workspace/windows/powertoys/PowerToys Run/Settings/PowerToysRunSettings.json": {
+    "mtime": 1796579383.6486664,
+    "seen": 1796592191.884372,
+    "ast_hash": "eafc51df99ca4daa1f1632195e78c3d4",
+    "semantic_hash": "eafc51df99ca4daa1f1632195e78c3d4"
+  },
+  "workspace/windows/powertoys/PowerToys Run/settings.json": {
+    "mtime": 1796579383.6403904,
+    "seen": 1796592191.8843725,
+    "ast_hash": "13b65f8eef30863651ead1320396c803",
+    "semantic_hash": "13b65f8eef30863651ead1320396c803"
+  },
+  "workspace/windows/powertoys/QuickAccent/settings.json": {
+    "mtime": 1796429408.7132888,
+    "seen": 1796592191.884373,
+    "ast_hash": "e39a4a81dab071fbe0407e036be9c3da",
+    "semantic_hash": "e39a4a81dab071fbe0407e036be9c3da"
+  },
+  "workspace/windows/powertoys/Shortcut Guide/settings.json": {
+    "mtime": 1796446184.5592942,
+    "seen": 1796592191.8843734,
+    "ast_hash": "2e44a7ba147bfa6e5b4e0615290fa19f",
+    "semantic_hash": "2e44a7ba147bfa6e5b4e0615290fa19f"
+  },
+  "workspace/windows/powertoys/TextExtractor/settings.json": {
+    "mtime": 1796429408.7194657,
+    "seen": 1796592191.884374,
+    "ast_hash": "9fb3269942b6d62fc5e04b17580f99e1",
+    "semantic_hash": "9fb3269942b6d62fc5e04b17580f99e1"
+  },
+  "workspace/windows/powertoys/Workspaces/settings.json": {
+    "mtime": 1796429408.7209735,
+    "seen": 1796592191.884375,
+    "ast_hash": "1bac1b1257f400aa922996462a32ff65",
+    "semantic_hash": "1bac1b1257f400aa922996462a32ff65"
+  },
+  "workspace/windows/powertoys/settings.json": {
+    "mtime": 1796446184.557089,
+    "seen": 1796592191.8843756,
+    "ast_hash": "2d9d5647f4322c255b2efb0106ef6fdb",
+    "semantic_hash": "2d9d5647f4322c255b2efb0106ef6fdb"
+  },
+  "workspace/windows/setup-work.ps1": {
+    "mtime": 1796407447.1176322,
+    "seen": 1796592191.8843763,
+    "ast_hash": "049b6659d5046c8019b0687021781020",
+    "semantic_hash": "049b6659d5046c8019b0687021781020"
+  },
+  "workspace/windows/terminal/Microsoft.PowerShell_profile.ps1": {
+    "mtime": 1796397469.8400774,
+    "seen": 1796592191.8843765,
+    "ast_hash": "42564c3fbaa3f9d156422e8fb2ec4575",
+    "semantic_hash": "42564c3fbaa3f9d156422e8fb2ec4575"
+  },
+  "workspace/windows/terminal/oh-my-posh themes/kushal.omp.json": {
+    "mtime": 1745486511.5552092,
+    "seen": 1796592191.884377,
+    "ast_hash": "4d93a7191d1dd7e57472035e2ceae5ec",
+    "semantic_hash": "4d93a7191d1dd7e57472035e2ceae5ec"
+  },
+  "workspace/windows/terminal/settings.json": {
+    "mtime": 1796397619.4401636,
+    "seen": 1796592191.884378,
+    "ast_hash": "d512fdcdee24a447a7ffa33684c729a8",
+    "semantic_hash": "d512fdcdee24a447a7ffa33684c729a8"
+  },
+  "workspace/windows/windhawk/mods.json": {
+    "mtime": 1796588097.2231932,
+    "seen": 1796592191.8843784,
+    "ast_hash": "33a72c9df8f5228543a69483139a1d93",
+    "semantic_hash": "33a72c9df8f5228543a69483139a1d93"
+  },
+  "workspace/windows/windhawk/windhawk.ps1": {
+    "mtime": 1796588088.8769507,
+    "seen": 1796592191.884379,
+    "ast_hash": "42a219c9c4d7f24d4e902339317e0a81",
+    "semantic_hash": "42a219c9c4d7f24d4e902339317e0a81"
+  },
+  "workspace/windows/winfetch/config.ps1": {
+    "mtime": 1749861979.4929247,
+    "seen": 1796592191.8843794,
+    "ast_hash": "35662e2f3cf07d75bb4e451fec3066c7",
+    "semantic_hash": "35662e2f3cf07d75bb4e451fec3066c7"
+  },
+  "workspace/windows/winfetch/winfetch.ps1": {
+    "mtime": 1746735413.364117,
+    "seen": 1796592191.8843799,
+    "ast_hash": "2670cd964433b956fb3ea7e7ba10233a",
+    "semantic_hash": "2670cd964433b956fb3ea7e7ba10233a"
+  },
+  "README.md": {
+    "mtime": 1796398385.7259903,
+    "seen": 1796592191.8843806,
+    "ast_hash": "6b67f28a57d2c02c6aaa4c9c10de00f1",
+    "semantic_hash": "6b67f28a57d2c02c6aaa4c9c10de00f1"
+  },
+  "tools/NotAFK/README.md": {
+    "mtime": 1789565737.358757,
+    "seen": 1796592191.8843813,
+    "ast_hash": "885d77524a768af933e5da623b314e4c",
+    "semantic_hash": "885d77524a768af933e5da623b314e4c"
+  },
+  "tools/README.md": {
+    "mtime": 1796591291.7226298,
+    "seen": 1796592191.884382,
+    "ast_hash": "d6c3d3c17c687500c05e37667d75ca58",
+    "semantic_hash": "d6c3d3c17c687500c05e37667d75ca58"
+  },
+  "tools/umentor_query.txt": {
+    "mtime": 1789656477.7792826,
+    "seen": 1796592191.8843825,
+    "ast_hash": "e755d7763d8dd8dbccb243d67369c9b2",
+    "semantic_hash": "e755d7763d8dd8dbccb243d67369c9b2"
+  },
+  "workspace/AGENTS.md": {
+    "mtime": 1796591347.8641229,
+    "seen": 1796592191.884383,
+    "ast_hash": "29d4b480d459ecf88b47932e2962cbc1",
+    "semantic_hash": "29d4b480d459ecf88b47932e2962cbc1"
+  },
+  "workspace/docs/git_conventional_commits.txt": {
+    "mtime": 1745486511.5510402,
+    "seen": 1796592191.8843834,
+    "ast_hash": "6c7ff5f99358900c5c5cb5b7d90445d7",
+    "semantic_hash": "6c7ff5f99358900c5c5cb5b7d90445d7"
+  }
+}

@@ -25,6 +25,8 @@ Este repositório guarda apenas configurações pessoais sem senhas ou tokens. A
 - `windows/terminal/`: Windows Terminal, perfil PowerShell e tema Oh My Posh.
 - `windows/winfetch/`: Winfetch e sua configuração.
 - `windows/powertoys/`: configurações do PowerToys, espelhando `%LOCALAPPDATA%\Microsoft\PowerToys` (geral, cada módulo, layouts do FancyZones e plugins do PowerToys Run).
+- `windows/windhawk/`: inventário do Windhawk. `mods.json` lista os mods, se estão ativos e as configurações de cada um; `mods/` guarda o código dos mods locais (feitos ou adaptados por mim); `windhawk.ps1` exporta e reaplica esse inventário.
+- `../tools/`: ferramentas avulsas, descritas em `tools/README.md` com o sistema a que cada uma se destina.
 - `linux/ubuntu-wsl/`: arquivos Bash herdados do antigo `wls/`. Eles parecem vir de Ubuntu/WSL; confirme a distribuição antes de aplicá-los.
 - `linux/arch/`, `linux/nixos/` e `linux/steamos/`: espaços reservados para configurações próprias dessas distribuições. Não reutilize arquivos de Ubuntu sem conferir compatibilidade. SteamOS ainda não tem configuração capturada.
 
@@ -32,15 +34,17 @@ Este repositório guarda apenas configurações pessoais sem senhas ou tokens. A
 
 ### Ferramentas usadas
 
-| Finalidade | Ferramenta e localização atual | Conferência após remontar o PC |
-| --- | --- | --- |
-| Versões do Java | JVMS em `dev/java/JVMS/jvms.exe`; JDK ativo exposto em `C:\Program Files\jdk` por `JAVA_HOME` | `jvms list`, `java -version` |
-| Versões do Node.js | NVM for Windows em `dev/node/nvm/nvm.exe`; `NVM_HOME` aponta para essa pasta e `NVM_SYMLINK` para `dev/node/nodejs` | `nvm list`, `node --version`, `npm --version` |
-| Versões do Python | pyenv-win em `dev/python/pyenv`; `PYENV_ROOT`, `PYENV_HOME` e `PYENV` apontam para essa instalação | `pyenv versions`, `python --version` |
-| Ambientes e pacotes Python | `uv` em `~/.local/bin/uv.exe` | `uv --version` |
-| Pacotes de sistema | Chocolatey e WinGet | `choco list --limit-output`, `winget list` |
-| Utilitários do Windows (FancyZones, PowerToys Run etc.) | PowerToys instalado por usuário via WinGet em `%LOCALAPPDATA%\PowerToys` | `winget list --id Microsoft.PowerToys -e` |
-| Build Android/Java | Android SDK em `%LOCALAPPDATA%\Android\Sdk`; Gradle instalado pelo Chocolatey | `adb version`, `gradle --version` |
+| Finalidade                                              | Ferramenta e localização atual                                                                                           | Conferência após remontar o PC                                            |
+|---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| Versões do Java                                         | JVMS em `dev/java/JVMS/jvms.exe`; JDK ativo exposto em `C:\Program Files\jdk` por `JAVA_HOME`                            | `jvms list`, `java -version`                                              |
+| Versões do Node.js                                      | NVM for Windows em `dev/node/nvm/nvm.exe`; `NVM_HOME` aponta para essa pasta e `NVM_SYMLINK` para `dev/node/nodejs`      | `nvm list`, `node --version`, `npm --version`                             |
+| Versões do Python                                       | pyenv-win em `dev/python/pyenv`; `PYENV_ROOT`, `PYENV_HOME` e `PYENV` apontam para essa instalação                       | `pyenv versions`, `python --version`                                      |
+| Ambientes e pacotes Python                              | `uv` em `~/.local/bin/uv.exe`                                                                                            | `uv --version`                                                            |
+| Pacotes de sistema                                      | Chocolatey e WinGet                                                                                                      | `choco list --limit-output`, `winget list`                                |
+| Utilitários do Windows (FancyZones, PowerToys Run etc.) | PowerToys instalado por usuário via WinGet em `%LOCALAPPDATA%\PowerToys`                                                 | `winget list --id Microsoft.PowerToys -e`                                 |
+| Build Android/Java                                      | Android SDK em `%LOCALAPPDATA%\Android\Sdk`; Gradle instalado pelo Chocolatey                                            | `adb version`, `gradle --version`                                         |
+| Busca instantânea de arquivos e tamanhos de pastas      | Everything 1.5 (voidtools), versão portátil em `dev/tools/Everything`, com o serviço `Everything` e início com o Windows | `Get-Service Everything`, pesquisar um arquivo na janela do Everything    |
+| Mods do Windows (taskbar, menu Iniciar, Explorer)       | Windhawk instalado via WinGet; mods e configurações em `workspace/windows/windhawk`                                      | `winget list --id RamenSoftware.Windhawk -e`, `windhawk.ps1 -Mode Status` |
 
 JVMS, NVM e pyenv-win são gerenciadores de versões; `uv` gerencia ambientes e dependências Python. Chocolatey e WinGet instalam ferramentas no sistema. A lista descreve o estado observado neste PC, não versões obrigatórias para todos os projetos.
 
@@ -53,7 +57,19 @@ JVMS, NVM e pyenv-win são gerenciadores de versões; `uv` gerencia ambientes e 
 5. Instale o Android SDK e defina `ANDROID_HOME` e `ANDROID_SDK_ROOT` para o diretório real do SDK. Gradle foi encontrado pelo Chocolatey; confira a versão exigida por cada projeto antes de instalar ou atualizar.
 6. Instale o PowerToys com `winget install --id Microsoft.PowerToys -e --source winget --scope user` e abra-o uma vez para criar a pasta de configuração. Feche-o pela bandeja antes do `Push`, pois ele regrava as configurações ao sair; o script avisa se ele ainda estiver aberto. O `Push` aplica os módulos ativados (`settings.json` da raiz), as configurações de cada módulo, o mapeamento do Keyboard Manager, os plugins do PowerToys Run e os layouts do FancyZones. Depois dele, abra o PowerToys, confira os módulos e, no editor do FancyZones (`Win+Shift+'`), aplique `Layout personalizado 1` no monitor ultrawide (o layout foi desenhado para uma área de 3440x1392).
    O sincronizador grava `%LOCALAPPDATA%` no lugar do caminho do usuário e o expande no `Push`. Ficam de fora, por serem estado da máquina ou histórico: logs, `Updates/`, `UpdateState.json`, `last_version_run.json`, `oobe_settings.json`, `settings-placement.json`, `settings-telemetry.json`, o histórico do Color Picker, as listas recentes do PowerRename, o histórico, o cache e as seleções do PowerToys Run e, no FancyZones, `applied-layouts.json` (traz identificadores e números de série dos monitores), `app-zone-history.json`, `editor-parameters.json` e `last-used-virtual-desktop.json`. Para versionar outro arquivo do PowerToys, inclua-o em `$powerToysInclude` no `sync.ps1`.
-7. Sincronize as configurações pessoais pelos comandos abaixo. A sincronização não instala os programas nem configura `PATH` ou variáveis de ambiente.
+7. Instale o Everything 1.5 portátil em `dev/tools/Everything`, pasta ignorada pelo Git. Baixe o zip x64 portátil da versão 1.5 pela página oficial da voidtools (o 1.5 fica no tópico de downloads do fórum; a versão observada neste PC é 1.5.0.1425b) e extraia-o nessa pasta. Não use o instalador nem o pacote do WinGet: eles instalam em `Program Files`. Abra o `Everything.exe`, e em **Ferramentas > Opções**:
+   - em **Geral**, ative o **Serviço do Everything** (indexa NTFS sem pedir administrador) e **Iniciar com o Windows**;
+   - em **Índices**, ative **Indexar tamanho do arquivo** e **Indexar tamanho da pasta**; o mod *Better file sizes in Explorer details* do Windhawk depende disso para mostrar o tamanho das pastas;
+   - mantenha a instância sem nome (`instance_name` vazio no `Everything.ini`), que é a que o mod procura.
+   Confirme com `Get-Service Everything` (em execução, início automático) e com uma pesquisa na janela do Everything.
+8. Instale o Windhawk com `winget install --id RamenSoftware.Windhawk -e --source winget`. Em seguida:
+   - instale pelo catálogo do Windhawk cada mod de `windhawk/mods.json` que não comece com `local@`;
+   - para cada mod local (`local@...`), clique em **Create a New Mod**, cole o arquivo correspondente de `windhawk/mods/`, compile com Ctrl+B e saia do editor;
+   - num PowerShell como administrador, execute `pwsh -NoProfile -File .\workspace\windows\windhawk\windhawk.ps1 -Mode Push` a partir da raiz do repositório. Ele grava as configurações salvas e ativa ou desativa cada mod como no inventário; mods ainda não instalados são apontados e pulados;
+   - desative e reative os mods (ou reinicie o Windhawk) para que releiam as configurações, e confira com `-Mode Status`.
+   `windows-11-file-explorer-styler-blurfix` é uma versão adaptada do *Windows 11 File Explorer Styler*: tinta configurável no blur, glifos claros nos botões da janela, painel lateral escurecido e alfinetes afastados da borda. Mantenha o mod original do catálogo desativado ou desinstalado, pois os dois mexem no Explorer. Ele não recebe as atualizações do original.
+   Para trazer mudanças feitas no Windhawk para o repositório, execute `windhawk.ps1 -Mode Pull` (não precisa de administrador) e revise o `git diff`. Mods com `-debug` no nome não entram no inventário.
+9. Sincronize as configurações pessoais pelos comandos abaixo. A sincronização não instala os programas nem configura `PATH` ou variáveis de ambiente.
 
 ### Configurações versionadas
 

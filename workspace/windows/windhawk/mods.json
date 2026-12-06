@@ -1,0 +1,131 @@
+{
+  "explorer-details-better-file-sizes": {
+    "version": "1.6",
+    "enabled": true,
+    "local": false,
+    "settings": {
+      "calculateFolderSizes": "everything",
+      "disableKbOnlySizes": "1",
+      "sortSizesMixFolders": 1,
+      "useIecTerms": 0
+    }
+  },
+  "local@windows-11-file-explorer-styler-blurfix": {
+    "version": "1.7.2",
+    "enabled": true,
+    "local": true,
+    "settings": {
+      "backgroundTranslucentEffect": "acrylicblur",
+      "blurDarkCaptionButtons": 1,
+      "blurTintOpacity": 60,
+      "controlStyles[0].styles[0]": "Background=Transparent",
+      "controlStyles[0].target": "Grid#HomeViewRootGrid",
+      "controlStyles[1].styles[0]": "Background=Transparent",
+      "controlStyles[1].target": "FileExplorerExtensions.GalleryViewControl#GalleryViewControl > Grid",
+      "controlStyles[2].styles[0]": "Background=Transparent",
+      "controlStyles[2].target": "Microsoft.UI.Xaml.Controls.Grid#GalleryRootGrid",
+      "controlStyles[3].styles[0]": "Background=#99000000",
+      "controlStyles[3].target": "Grid#TabContainerGrid",
+      "controlStyles[4].styles[0]": "Background=#99000000",
+      "controlStyles[4].target": "Grid#NavigationBarControlGrid",
+      "controlStyles[5].styles[0]": "Background=#99000000",
+      "controlStyles[5].target": "FileExplorerExtensions.CommandBarControl_Wave1 > Grid, Grid#CommandBarControlRootGrid",
+      "controlStyles[6].styles[0]": "Fill=Transparent",
+      "controlStyles[6].target": "TabViewItem > Grid#LayoutRoot > Canvas > Microsoft.UI.Xaml.Shapes.Path#SelectedBackgroundPath",
+      "explorerFrameContainerHeight": 0,
+      "navPanePinPadding": 10,
+      "navPaneTintOpacity": 60,
+      "theme": "MicaBar",
+      "xamlDiagnosticsHandling": "alert"
+    }
+  },
+  "slick-window-arrangement": {
+    "version": "1.0.2",
+    "enabled": true,
+    "local": false,
+    "settings": {
+      "KeysToDisableSnapping.Alt": 1,
+      "KeysToDisableSnapping.Ctrl": 0,
+      "KeysToDisableSnapping.Shift": 0,
+      "SlidingAnimation": 1,
+      "SlidingAnimationSlowdown": 15,
+      "SnapWindowsDistance": 25,
+      "SnapWindowsWhenDragging": 1,
+      "SnapWindowsWhenSliding": 1
+    }
+  },
+  "taskbar-auto-hide-when-maximized": {
+    "version": "1.2.6",
+    "enabled": true,
+    "local": false,
+    "settings": {
+      "foregroundWindowOnly": 0,
+      "mode": "intersected",
+      "oldTaskbarOnWin11": 0,
+      "primaryMonitorOnly": 0
+    }
+  },
+  "taskbar-dock-animation": {
+    "version": "1.9.2",
+    "enabled": true,
+    "local": false,
+    "settings": {
+      "AnimationType": 0,
+      "BounceDelay": 500,
+      "DisableBounce": 0,
+      "DisableVerticalBounce": 0,
+      "EffectRadius": 100,
+      "ExcludeSystemButtonsMode": 0,
+      "FocusDuration": 150,
+      "LerpSpeed": 60,
+      "MaxScale": 130,
+      "MirrorForTopTaskbar": 0,
+      "SpacingFactor": 50,
+      "TaskbarLabelsMode": 0
+    }
+  },
+  "taskbar-icon-size": {
+    "version": "1.3.11",
+    "enabled": true,
+    "local": false,
+    "settings": {
+      "IconSize": 26,
+      "IconSizeSmall": 16,
+      "TaskbarButtonWidth": 40,
+      "TaskbarButtonWidthSmall": 32,
+      "TaskbarHeight": 64
+    }
+  },
+  "windows-11-notification-center-styler": {
+    "version": "1.8",
+    "enabled": true,
+    "local": false,
+    "settings": {
+      "theme": "TintedGlass"
+    }
+  },
+  "windows-11-start-menu-styler": {
+    "version": "1.8",
+    "enabled": true,
+    "local": false,
+    "settings": {
+      "controlStyles[0].styles[0]": "Background:=<WindhawkBlur BlurAmount=\"20\" TintColor=\"#FF000000\" TintOpacity=\"0.6\" />",
+      "controlStyles[0].target": "Border#AcrylicBorder",
+      "theme": "LayerMicaUI"
+    }
+  },
+  "windows-11-taskbar-styler": {
+    "version": "1.11.2",
+    "enabled": true,
+    "local": false,
+    "settings": {
+      "controlStyles[0].styles[0]": "Margin=0,3,{{$TrayInFrame?0:12}},12",
+      "controlStyles[0].target": "Taskbar.TaskbarFrame > Grid#RootGrid",
+      "controlStyles[1].styles[0]": "Margin=6,6,6,15",
+      "controlStyles[1].target": "StackPanel#SystemTrayFrameGrid, Grid#SystemTrayFrameGrid",
+      "styleConstants[0]": "Background=<WindhawkBlur BlurAmount=\"15\" TintColor=\"#FF000000\" TintOpacity=\"0.6\" />",
+      "styleConstants[1]": "ElementBackground=<WindhawkBlur BlurAmount=\"20\" TintColor=\"#FF000000\" TintOpacity=\"0.6\" />",
+      "theme": "LiquidGlass_variant_Alternate"
+    }
+  }
+}

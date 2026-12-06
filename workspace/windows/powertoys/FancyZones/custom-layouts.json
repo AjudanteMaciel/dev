@@ -5,32 +5,32 @@
       "name": "Layout personalizado 1",
       "type": "canvas",
       "info": {
-        "ref-width": 3440,
-        "ref-height": 1392,
+        "ref-width": 3392,
+        "ref-height": 1440,
         "zones": [
           {
-            "X": 460,
-            "Y": 35,
-            "width": 2520,
-            "height": 1322
+            "X": 453,
+            "Y": 36,
+            "width": 2484,
+            "height": 1367
           },
           {
-            "X": 980,
-            "Y": 160,
-            "width": 1480,
-            "height": 1072
+            "X": 966,
+            "Y": 165,
+            "width": 1459,
+            "height": 1108
           },
           {
-            "X": 2980,
-            "Y": 35,
-            "width": 460,
-            "height": 1322
+            "X": 2938,
+            "Y": 36,
+            "width": 453,
+            "height": 1367
           },
           {
             "X": 0,
-            "Y": 35,
-            "width": 460,
-            "height": 1322
+            "Y": 36,
+            "width": 453,
+            "height": 1367
           }
         ],
         "sensitivity-radius": 20

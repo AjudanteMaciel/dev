@@ -1,0 +1,1 @@
+{"excludes": ["workspace/fonts/**", "workspace/icons/**", "**/*.ttf", "**/*.ico", "**/desktop.ini", "**/.gitkeep", "ia/skills/repo-dev/**", "workspace/windows/windhawk/mods/**"]}
