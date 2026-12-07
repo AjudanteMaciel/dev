@@ -93,7 +93,7 @@
       "IconSizeSmall": 16,
       "TaskbarButtonWidth": 40,
       "TaskbarButtonWidthSmall": 32,
-      "TaskbarHeight": 64
+      "TaskbarHeight": 76
     }
   },
   "windows-11-notification-center-styler": {
@@ -119,10 +119,18 @@
     "enabled": true,
     "local": false,
     "settings": {
-      "controlStyles[0].styles[0]": "Margin=0,3,{{$TrayInFrame?0:12}},12",
+      "controlStyles[0].styles[0]": "Margin=0,15,{{$TrayInFrame?0:12}},12",
+      "controlStyles[0].styles[1]": "CornerRadius=0",
+      "controlStyles[0].styles[2]": "Background:=Transparent",
+      "controlStyles[0].styles[3]": "BorderThickness=0",
       "controlStyles[0].target": "Taskbar.TaskbarFrame > Grid#RootGrid",
       "controlStyles[1].styles[0]": "Margin=6,6,6,15",
       "controlStyles[1].target": "StackPanel#SystemTrayFrameGrid, Grid#SystemTrayFrameGrid",
+      "controlStyles[2].styles[0]": "Background:=$Background",
+      "controlStyles[2].styles[1]": "BorderBrush:=$BorderBrush",
+      "controlStyles[2].styles[2]": "BorderThickness=$BorderThickness",
+      "controlStyles[2].styles[3]": "CornerRadius=$CornerRadius",
+      "controlStyles[2].target": "Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid",
       "styleConstants[0]": "Background=<WindhawkBlur BlurAmount=\"15\" TintColor=\"#FF000000\" TintOpacity=\"0.6\" />",
       "styleConstants[1]": "ElementBackground=<WindhawkBlur BlurAmount=\"20\" TintColor=\"#FF000000\" TintOpacity=\"0.6\" />",
       "theme": "LiquidGlass_variant_Alternate"
