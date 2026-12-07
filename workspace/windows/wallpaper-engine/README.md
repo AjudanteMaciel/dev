@@ -19,6 +19,7 @@ O que a versão acrescenta ao original:
 - Ajuste da imagem (cobrir, ajustar, esticar ou zoom/posição livre, com alinhamento e cor das bordas).
 - Contorno reativo ao áudio a partir de uma máscara opcional.
 - Brilho permanente da imagem.
+- Limite do movimento de câmera em cada direção (esquerda, direita, cima e baixo; 0% trava o lado).
 - Opção para desligar a animação de carregamento e correção do flash branco ao carregar.
 
 O projeto já está limpo e pronto para publicar: textos em inglês, sem caminhos pessoais, padrões do original, crédito e link do original na descrição.
