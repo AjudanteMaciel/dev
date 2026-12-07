@@ -50,6 +50,32 @@ function ConvertTo-LocalText([string]$Text) {
     $Text.Replace('%LOCALAPPDATA%', $env:LOCALAPPDATA.Replace('\', '\\'))
 }
 
+# Campos que o PowerToys regrava sozinho a cada uso. Se só eles mudaram, o Pull não toca no
+# arquivo: contador de aberturas e posição da janela do PowerToys Run, horário da última
+# indexação do plugin de programas e as descrições dos plugins (a de Hora e Data traz a data de hoje).
+$powerToysVolatile = @('ActivateTimes', 'WindowLeft', 'WindowTop', 'LastIndexTime', 'Description')
+function Remove-VolatileKey($Node) {
+    if ($Node -is [System.Collections.IList]) {
+        foreach ($item in $Node) { Remove-VolatileKey $item }
+    } elseif ($Node -is [System.Management.Automation.PSCustomObject]) {
+        foreach ($property in @($Node.PSObject.Properties)) {
+            if ($property.Name -in $powerToysVolatile) { $Node.PSObject.Properties.Remove($property.Name) }
+            else { Remove-VolatileKey $property.Value }
+        }
+    }
+}
+function Test-TrivialChange([string]$Old, [string]$New) {
+    try {
+        $before = ConvertFrom-Json -InputObject $Old
+        $after = ConvertFrom-Json -InputObject $New
+    } catch {
+        return $false
+    }
+    Remove-VolatileKey $before
+    Remove-VolatileKey $after
+    (ConvertTo-Json -InputObject $before -Depth 100 -Compress) -ceq (ConvertTo-Json -InputObject $after -Depth 100 -Compress)
+}
+
 if ($Mode -eq 'Push' -and (Get-Process -Name 'PowerToys' -ErrorAction SilentlyContinue)) {
     Write-Warning 'PowerToys está aberto e pode sobrescrever a configuração aplicada. Feche-o pela bandeja e execute Push de novo.'
 }
@@ -75,7 +101,11 @@ foreach ($entry in $files) {
     if ($entry.Count -gt 2) {
         $text = [System.IO.File]::ReadAllText($source)
         $text = if ($Mode -eq 'Push') { ConvertTo-LocalText $text } else { ConvertTo-RepoText $text }
-        if ((Test-Path -LiteralPath $destination) -and [System.IO.File]::ReadAllText($destination) -ceq $text) { continue }
+        if (Test-Path -LiteralPath $destination) {
+            $current = [System.IO.File]::ReadAllText($destination)
+            if ($current -ceq $text) { continue }
+            if ($Mode -ne 'Push' -and (Test-TrivialChange $current $text)) { continue }
+        }
         if ($Mode -eq 'Status') {
             Write-Host "Diferente: $($entry[0])"
             continue
