@@ -26,6 +26,7 @@ Repositório **público** de ambiente pessoal de desenvolvimento. Clone observad
 - `sync.ps1` (Windows): espelha configs entre o sistema e o repo. Modos `Status`, `Pull` (sistema → repo), `Push` (repo → sistema) e `-InstallTask` (tarefa `DevWorkspaceConfigPull`, Pull a cada hora, sem commit). Cobre VS Code, Windows Terminal, perfil PowerShell + tema Oh My Posh, Winfetch e PowerToys.
 - PowerToys: `windows/powertoys/` espelha `%LOCALAPPDATA%\Microsoft\PowerToys`, filtrado pela regex `$powerToysInclude` do `sync.ps1`. Caminhos do usuário viram `%LOCALAPPDATA%` no repo e são expandidos no Push. Estado de máquina (logs, históricos, `applied-layouts.json`) fica fora.
 - Windhawk: `windows/windhawk/windhawk.ps1` (Status/Pull/Push) mantém `mods.json` (mods, ativação, settings lidos de `HKLM:\SOFTWARE\Windhawk\Engine\Mods`) e `mods/*.wh.cpp` (mods locais). Push exige admin.
+- Wallpaper Engine: `windows/wallpaper-engine/` guarda a imagem e a máscara de contorno do wallpaper `ASCII-Ajustavel`. Fora do `sync.ps1`; aplicação manual descrita no `workspace/AGENTS.md`.
 - `linux/sync.sh status|pull|push|--install-timer`: equivalente no Linux; só Ubuntu/WSL tem arquivos, Arch/NixOS/SteamOS são placeholders.
 - `windows/setup-work.ps1 -Url <url>`: inicializa o repo privado em `work/` (init + pull) e cria as junctions de skills; `-SkillsOnly` só refaz as junctions.
 - `vscode/`, `fonts/` (FiraCode Nerd Font), `icons/`, `docs/git_conventional_commits.txt` (referência de mensagens de commit).

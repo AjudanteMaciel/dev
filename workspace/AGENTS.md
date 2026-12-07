@@ -25,6 +25,7 @@ Este repositório guarda apenas configurações pessoais sem senhas ou tokens. A
 - `windows/terminal/`: Windows Terminal, perfil PowerShell e tema Oh My Posh.
 - `windows/winfetch/`: Winfetch e sua configuração.
 - `windows/powertoys/`: configurações do PowerToys, espelhando `%LOCALAPPDATA%\Microsoft\PowerToys` (geral, cada módulo, layouts do FancyZones e plugins do PowerToys Run).
+- `windows/wallpaper-engine/`: imagem (`user_image`) e máscara de contorno (`contour_mask`) usadas no meu wallpaper `ASCII-Ajustavel` do Wallpaper Engine. Não entram no `sync.ps1`; são aplicadas à mão (ver setup do Windows).
 - `windows/windhawk/`: inventário do Windhawk. `mods.json` lista os mods, se estão ativos e as configurações de cada um; `mods/` guarda o código dos mods locais (feitos ou adaptados por mim); `windhawk.ps1` exporta e reaplica esse inventário.
 - `../tools/`: ferramentas avulsas, descritas em `tools/README.md` com o sistema a que cada uma se destina.
 - `linux/ubuntu-wsl/`: arquivos Bash herdados do antigo `wls/`. Eles parecem vir de Ubuntu/WSL; confirme a distribuição antes de aplicá-los.
@@ -69,7 +70,8 @@ JVMS, NVM e pyenv-win são gerenciadores de versões; `uv` gerencia ambientes e 
    - desative e reative os mods (ou reinicie o Windhawk) para que releiam as configurações, e confira com `-Mode Status`.
    `windows-11-file-explorer-styler-blurfix` é uma versão adaptada do *Windows 11 File Explorer Styler*: tinta configurável no blur, glifos claros nos botões da janela, painel lateral escurecido e alfinetes afastados da borda. Mantenha o mod original do catálogo desativado ou desinstalado, pois os dois mexem no Explorer. Ele não recebe as atualizações do original.
    Para trazer mudanças feitas no Windhawk para o repositório, execute `windhawk.ps1 -Mode Pull` (não precisa de administrador) e revise o `git diff`. Mods com `-debug` no nome não entram no inventário.
-9. Sincronize as configurações pessoais pelos comandos abaixo. A sincronização não instala os programas nem configura `PATH` ou variáveis de ambiente.
+9. Para o Wallpaper Engine (Steam), copie as imagens de `windows/wallpaper-engine/` para `~/Pictures`. Abra o wallpaper `ASCII-Ajustavel` (projeto local em `wallpaper_engine/projects/myprojects/`) e, nas propriedades, selecione `Retrato Encantado com Fumaça e Ouro.png` como imagem (`user_image`) e `Retrato Neon de Contorno Monocromático.png` como máscara de contorno (`contour_mask`). O Wallpaper Engine guarda esses caminhos em `config.json`, dentro da pasta de instalação; se as imagens estiverem em outro lugar, selecione-as de novo pela interface.
+10. Sincronize as configurações pessoais pelos comandos abaixo. A sincronização não instala os programas nem configura `PATH` ou variáveis de ambiente.
 
 ### Configurações versionadas
 
