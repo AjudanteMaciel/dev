@@ -1,6 +1,6 @@
 {
 
-    "workbench.iconTheme": "icons",
+    "workbench.iconTheme": "material-icon-theme",
     "window.menuBarVisibility": "toggle",
 
     // fonts -------------------------------------------------------  ==>
@@ -12,7 +12,7 @@
     "editor.fontSize": 13,
     "terminal.integrated.fontSize": 12,
     "git.openRepositoryInParentFolders": "always",
-    "typescript.updateImportsOnFileMove.enabled": "always",
+    "js/ts.updateImportsOnFileMove.enabled": "always",
 
     // extensions -------------------------------------------------------  ==>
 
@@ -49,11 +49,6 @@
     "styled-colors.styled_colors": [
         "BROWSERS_COLORS"
     ],
-
-    "BracketHighlighter.blurOutOfScopeText": true,
-    "BracketHighlighter.customSymbols": [],
-    "BracketHighlighter.differentSymbolHighlightingUsed": true,
-    "javascript.updateImportsOnFileMove.enabled": "always",
     "powershell.promptToUpdatePowerShell": false,
     "editor.unicodeHighlight.nonBasicASCII": false,
     "git.blame.statusBarItem.enabled": true,
