@@ -10,6 +10,7 @@ O repositório contém várias pastas que agrupam projetos e ambientes de desenv
 dev/
 ├── android/   # Projetos relacionados ao desenvolvimento Android
 ├── docker/    # Contém arquivos relacionados ao Docker
+├── docs/      # Documentos pessoais (fora do Git)
 ├── go/        # Projetos e ambientes Go (Golang)
 ├── java/      # Projetos Java e JVM
 ├── node/      # Projetos Node.js e NVM

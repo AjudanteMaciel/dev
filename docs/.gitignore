@@ -1,0 +1,4 @@
+# Documentos pessoais: nada daqui vai para o Git.
+*
+!.gitignore
+!.gitkeep
