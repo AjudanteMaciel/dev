@@ -14,3 +14,4 @@ Regras que valem para todas as pastas de `dev`. Cada projeto pode ter o próprio
 3. Dados de `docs/` (CNPJ, CPF, senhas) não vão para commits, mensagens, logs nem outros arquivos; usar só na tarefa e no site oficial dela.
 4. Não emitir, pagar nem enviar nada em sistemas externos sem meu OK explícito.
 5. Preservar os arquivos `.gitkeep` e `desktop.ini` de organização das pastas.
+6. Antes de começar um projeto novo (mod, ferramenta, app, script público), fazer uma boa busca por algo que já resolva o mesmo problema: repositórios oficiais e catálogos do ecossistema (ex.: windhawk-mods), opções e configurações de ferramentas que já uso, GitHub e web. Mostrar o que encontrei e seguir só com meu OK. Se já existir, preferir usar ou contribuir com o existente. Motivo: o mod `taskbar-dock-click-through` saiu redundante com a opção *Click-through taskbar* do Windows 11 Taskbar Styler e o PR foi abandonado.
