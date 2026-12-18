@@ -19,7 +19,7 @@ O que a versão acrescenta ao original:
 - Ajuste da imagem (cobrir, ajustar, esticar ou zoom/posição livre, com alinhamento e cor das bordas).
 - Contorno reativo ao áudio a partir de uma máscara opcional.
 - Brilho permanente da imagem.
-- Ajuste de cor próprio (*Color Adjust*): saturação, contraste, gama (meios-tons) e matiz.
+- Ajuste de cor próprio (*Color Adjust*): saturação, contraste, gama (meios-tons), matiz e força de cada cor (vermelhos, amarelos, verdes, cianos, azuis e magentas).
 - Limite do movimento de câmera em cada direção (esquerda, direita, cima e baixo; 0% trava o lado).
 - Opção para desligar a animação de carregamento e correção do flash branco ao carregar.
 
