@@ -2,6 +2,10 @@
 
 Regras que valem para todas as pastas de `dev`. Cada projeto pode ter o próprio `AGENTS.md` com regras mais específicas, como [work/AGENTS.md](work/AGENTS.md) e [workspace/AGENTS.md](workspace/AGENTS.md).
 
+## Atalhos
+
+Em qualquer pasta de `dev`, quando eu pedir `/cp`,`$cp` ou simplesmente cp, siga a [skill cp](ia/skills/cp/SKILL.md) para copiar o trecho relevante da conversa para a área de transferência. Se eu indicar um trecho, dê preferência a ele.
+
 ## Pastas
 
 - `docs/`: meus documentos pessoais (MEI, NFS-e e outros). Fora do Git pelo `.gitignore` da própria pasta; nada dela vai para o remoto.

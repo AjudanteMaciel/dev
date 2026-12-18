@@ -1,0 +1,4 @@
+interface:
+  display_name: "cp"
+  short_description: "Copiar o texto relevante para a área de transferência"
+  default_prompt: "Use $cp para copiar o texto relevante da conversa."
