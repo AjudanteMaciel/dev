@@ -12,6 +12,7 @@ Como aplicar num PC novo: ver o setup do Windows em `workspace/AGENTS.md`.
 O código **não fica neste repositório**: ele deriva do trabalho do autor original, e este repo é público.
 
 - Projeto: `D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\myprojects\ASCII-Ajustavel`
+- Backup remoto **privado**: [AjudanteMaciel/wallpaper-ascii-ajustavel](https://github.com/AjudanteMaciel/wallpaper-ascii-ajustavel). A pasta do projeto é o próprio repositório; num PC novo, clonar direto em `projects\myprojects\ASCII-Ajustavel`. Manter privado enquanto o autor não autorizar.
 - Backups (versões anteriores e a máscara antiga): `D:\SteamLibrary\steamapps\common\wallpaper_engine\projects\ASCII-Ajustavel-backup`
 
 O que a versão acrescenta ao original:
