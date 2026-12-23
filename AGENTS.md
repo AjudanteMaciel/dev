@@ -9,6 +9,7 @@ Em qualquer pasta de `dev`, quando eu pedir `/cp`,`$cp` ou simplesmente cp, siga
 ## Pastas
 
 - `docs/`: meus documentos pessoais (MEI, NFS-e e outros). Fora do Git pelo `.gitignore` da própria pasta; nada dela vai para o remoto.
+- `ia/integracoes/`: guias das [integrações pessoais](ia/integracoes/README.md) (WhatsApp, Excalidraw, Google Agenda, MacroDroid, Notion). As de trabalho ficam em `work/integracoes/`.
 - Demais pastas: ver o [README](README.md).
 
 ## Regras

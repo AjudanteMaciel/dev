@@ -12,6 +12,8 @@ projects/*
 ia/*
 !ia/skills/
 !ia/Alethe/
+!ia/integracoes/
+ia/integracoes/*.local.md
 
 !*/.gitkeep
 
