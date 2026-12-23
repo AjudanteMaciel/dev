@@ -4,6 +4,8 @@ Regras que valem para todas as pastas de `dev`. Cada projeto pode ter o próprio
 
 ## Atalhos
 
+Em qualquer pasta de `dev`, para aprovar PRs de trabalho ou reagir no Teams, consulte [work/AGENTS.md](work/AGENTS.md) e siga a skill indicada ali, inclusive se o agente não descobrir skills automaticamente. Use o MCP de cada serviço primeiro. Se faltar a operação, avise e prefira integração direta autorizada. Não abra nem controle a interface do PC nesse fluxo sem pedido explícito.
+
 Em qualquer pasta de `dev`, quando eu pedir `/cp`,`$cp` ou simplesmente cp, siga a [skill cp](ia/skills/cp/SKILL.md) para copiar o trecho relevante da conversa para a área de transferência. Se eu indicar um trecho, dê preferência a ele.
 
 ## Pastas
