@@ -2,6 +2,8 @@
 
 Este diretório é o guia para **restaurar o ambiente após uma formatação ou atualizar uma máquina que ficou desatualizada**. Quando eu disser "leia o AGENTS.md de `dev/workspace` e configure/atualize este PC", execute o fluxo completo para o sistema detectado. Não espere que eu copie manualmente as configurações ou repita cada etapa deste arquivo. Descubra o caminho real do clone e do meu diretório pessoal; os caminhos abaixo descrevem a instalação observada em 04/12/2026 e podem mudar.
 
+Antes de formatar, siga [FORMATACAO.md](FORMATACAO.md): ele lista o que só existe no PC e a ordem de restauração.
+
 ## Instruções para o agente que fizer o setup
 
 1. Identifique o sistema operacional e, no Linux, a distribuição por `/etc/os-release`. Leia este arquivo, o `README.md` da raiz e os arquivos de configuração relevantes antes de alterar o sistema. Confira o estado atual do Git e preserve mudanças minhas que já estiverem pendentes.

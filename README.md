@@ -44,7 +44,7 @@ Dentro deste repositório, você também encontrará arquivos personalizados com
 - **icon_setup.bat**: Execute após clonar ou mover o repositório para aplicar os ícones das pastas. O script encontra os arquivos a partir da própria pasta do repositório.
 - **scripts/**: Contém scripts que configuram o ambiente de desenvolvimento, como instalações de dependências e setups para cada projeto.
 
-As configurações em `workspace/` estão organizadas em `windows/`, `linux/` e recursos compartilhados. Após formatar um sistema **ou para atualizar outra máquina desatualizada**, peça ao agente para ler [workspace/AGENTS.md](workspace/AGENTS.md) e configurar o ambiente completo; ele contém os fluxos de restauração, atualização e sincronização.
+As configurações em `workspace/` estão organizadas em `windows/`, `linux/` e recursos compartilhados. Antes de formatar, siga [workspace/FORMATACAO.md](workspace/FORMATACAO.md). Após formatar um sistema **ou para atualizar outra máquina desatualizada**, peça ao agente para ler [workspace/AGENTS.md](workspace/AGENTS.md) e configurar o ambiente completo; ele contém os fluxos de restauração, atualização e sincronização.
 
 ## 🚀 Contribuindo
 
