@@ -27,6 +27,7 @@ Este repositório guarda apenas configurações pessoais sem senhas ou tokens. A
 - `windows/powertoys/`: configurações do PowerToys, espelhando `%LOCALAPPDATA%\Microsoft\PowerToys` (geral, cada módulo, layouts do FancyZones e plugins do PowerToys Run).
 - `windows/wallpaper-engine/`: imagem (`user_image`) e máscara de contorno (`contour_mask`) usadas no meu wallpaper `ASCII-Ajustavel` do Wallpaper Engine. Não entram no `sync.ps1`; são aplicadas à mão (ver setup do Windows).
 - `windows/windhawk/`: inventário do Windhawk. `mods.json` lista os mods, se estão ativos e as configurações de cada um; `mods/` guarda o código dos mods locais (feitos ou adaptados por mim); `windhawk.ps1` exporta e reaplica esse inventário.
+- `../projects/`: projetos pessoais, um por subpasta e cada um com o próprio repositório Git. O conteúdo é ignorado por este repositório público; só `.gitkeep` e `desktop.ini` são versionados.
 - `../tools/`: ferramentas avulsas, descritas em `tools/README.md` com o sistema a que cada uma se destina.
 - `linux/ubuntu-wsl/`: arquivos Bash herdados do antigo `wls/`. Eles parecem vir de Ubuntu/WSL; confirme a distribuição antes de aplicá-los.
 - `linux/arch/`, `linux/nixos/` e `linux/steamos/`: espaços reservados para configurações próprias dessas distribuições. Não reutilize arquivos de Ubuntu sem conferir compatibilidade. SteamOS ainda não tem configuração capturada.
@@ -98,6 +99,12 @@ Use `bash workspace/linux/sync.sh status|pull|push`. O script detecta Arch, NixO
    - fazer login no Codex, no Claude Code e nas contas Git usadas;
    - configurar a VPN com os arquivos de `work/config/`, que não são versionados;
    - clonar os repositórios de trabalho em `work/repos/`.
+
+## Projetos pessoais
+
+1. Antes de formatar, confira cada subpasta de `projects/`: o que não tiver repositório remoto atualizado existe só nesta máquina e precisa de backup. Este repositório não guarda nada delas.
+2. No PC novo, a pasta vem do clone com o ícone. Pergunte quais projetos quero restaurar e clone cada um em `projects/<nome>`. Os que não tiverem remoto voltam pelo backup.
+3. Não registre aqui nomes, URLs nem detalhes de projetos privados.
 
 ## Manutenção
 

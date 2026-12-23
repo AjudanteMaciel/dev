@@ -14,6 +14,7 @@ dev/
 ├── go/        # Projetos e ambientes Go (Golang)
 ├── java/      # Projetos Java e JVM
 ├── node/      # Projetos Node.js e NVM
+├── projects/  # Meus projetos pessoais, cada um no próprio repositório (fora deste Git)
 ├── python/    # Projetos Python
 ├── react/     # Projetos React
 ├── work/      # Projetos de trabalho pessoal e freelances
