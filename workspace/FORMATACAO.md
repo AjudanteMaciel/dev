@@ -25,7 +25,7 @@ O backup terá chaves, sessões e senhas: usar disco criptografado ou arquivo co
 **Arquivos que o Git ignora** (Git Bash no Windows):
 
 ```bash
-git ls-files --others --ignored --exclude-standard --directory -- . ':!ia/SillyTavern'
+git ls-files --others --ignored --exclude-standard --directory | grep -v '^ia/SillyTavern'
 ```
 
 Tudo o que aparecer e não puder ser baixado de novo precisa de backup.
