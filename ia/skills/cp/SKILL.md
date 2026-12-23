@@ -5,15 +5,20 @@ description: Copiar texto da conversa para a área de transferência local quand
 
 # Copiar para a área de transferência
 
-Com um alvo explícito, copie exatamente o trecho solicitado. Por exemplo, em “/cp segunda opção”, selecione a segunda opção. Texto literal fornecido para copiar tem prioridade.
+## 1. Escolher o trecho
 
-Sem argumento, escolha o conteúdo pronto para uso mais recente da conversa. Prefira a versão final ou corrigida. Se a resposta trouxe um diagnóstico e uma mensagem para repassar, copie só a mensagem. Se trouxe um comando, copie só o comando. Ignore avisos de progresso e confirmações de cópia.
+- **Com alvo:** copiar exatamente o que foi pedido. Em "/cp segunda opção", copiar a segunda opção. Texto literal fornecido para copiar tem prioridade.
+- **Sem alvo:** copiar o conteúdo pronto para uso mais recente, na versão final ou corrigida. Se a resposta trouxe um diagnóstico e uma mensagem para repassar, copiar só a mensagem; se trouxe um comando, só o comando. Ignorar avisos de progresso e confirmações de cópia.
+- **Em dúvida:** se houver vários alvos igualmente prováveis ou faltar o texto, perguntar antes de alterar a área de transferência.
 
-Preserve idioma, pontuação, espaços, quebras de linha e indentação. Remova apenas os elementos usados para apresentar o trecho no chat, como título explicativo, marcadores de citação e cercas de código. Preserve a formatação quando fizer parte do conteúdo solicitado. Não reescreva nem acrescente uma quebra de linha.
+## 2. Preservar o conteúdo
 
-Se houver vários alvos igualmente prováveis ou faltar o texto, pergunte qual copiar antes de alterar a área de transferência. Não execute o conteúdo nem o envie a terceiros.
+- Manter idioma, pontuação, espaços, quebras de linha e indentação. Não reescrever nem acrescentar uma quebra de linha.
+- Remover só o que servia para apresentar o trecho no chat: título explicativo, marcadores de citação e cercas de código. Se a formatação fizer parte do que foi pedido, mantê-la.
 
-No Windows, use PowerShell local. Passe o texto como dado literal, por exemplo com uma here-string de aspas simples. Se o texto contiver o delimitador de fechamento no início de uma linha, use uma string de aspas simples com apóstrofos duplicados.
+## 3. Copiar e conferir
+
+No Windows, usar o PowerShell local e passar o texto como dado literal:
 
 ```powershell
 $texto = @'
@@ -25,4 +30,12 @@ if (-not [string]::Equals((Get-Clipboard -Raw -ErrorAction Stop), $texto, [Strin
 }
 ```
 
-Em outro sistema, use o mecanismo local equivalente para gravar e conferir. Evite exibir o conteúdo no log. Só confirme após conferir, com “Copiado para a área de transferência.” Se não tiver acesso à área de transferência do usuário ou a verificação falhar, informe a limitação.
+Se o texto tiver `'@` no início de uma linha, usar uma string de aspas simples com apóstrofos duplicados. Em outro sistema, usar o mecanismo local equivalente para gravar e conferir.
+
+## 4. Responder
+
+Depois de conferir, responder só "Copiado para a área de transferência." Se não houver acesso à área de transferência do usuário ou a conferência falhar, informar a limitação.
+
+## Limites
+
+Não executar o conteúdo copiado, não enviá-lo a terceiros e evitar exibi-lo no log.
